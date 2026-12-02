@@ -1,4 +1,3 @@
-
 import streamlit as st
 import pandas as pd
 import numpy as np
@@ -8,7 +7,7 @@ from datetime import date
 
 st.set_page_config(page_title="BOLT | Productivity Dashboard", page_icon="📊", layout="wide")
 
-st.title("📊 BOLT Productivity Analytics & WFM Dashboard")
+st.title("📊 BOLT Productivity Dashboard")
 st.caption("Upload your productivity report to explore every available sheet, column and record.")
 
 with st.sidebar:
